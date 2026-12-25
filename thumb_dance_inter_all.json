@@ -1,0 +1,267 @@
+{
+  "remove_ads": false,
+  "ads_placement": [
+    {
+      "network": 15,
+      "open": [],
+      "native": [
+        {
+          "id": "ads_resume",
+          "ad_unit_id": "ca-app-pub-2290293694594597/6083692383",
+          "ad_delta_time": 0,
+          "ad_await_time": 0,
+          "ad_show_at": 0,
+          "is_reload": false,
+          "ad_type": "full",
+          "is_load_n_show": false,
+          "is_await_show": false,
+          "is_force_show": true,
+          "ad_close": false
+        },
+        {
+          "id": "ads_splash_native",
+          "ad_unit_id": "ca-app-pub-2290293694594597/2659452690",
+          "ad_delta_time": 0,
+          "ad_await_time": 0,
+          "ad_show_at": 0,
+          "is_reload": false,
+          "ad_type": "full",
+          "is_load_n_show": false,
+          "is_await_show": false,
+          "is_force_show": false,
+          "ad_close": true
+        },
+        {
+          "id": "ads_native_splash",
+          "ad_unit_id": "ca-app-pub-2290293694594597/3991865608",
+          "ad_delta_time": 0,
+          "ad_await_time": 0,
+          "ad_show_at": 0,
+          "is_reload": false,
+          "ad_type": "button_top",
+          "is_load_n_show": true,
+          "is_await_show": false,
+          "is_force_show": false,
+          "ad_close": true
+        },
+        {
+          "id": "ads_space_home",
+          "ad_unit_id": "ca-app-pub-2290293694594597/7540228372",
+          "ad_delta_time": 25,
+          "ad_await_time": 0,
+          "ad_show_at": 0,
+          "ad_max_number": 0,
+          "is_reload": false,
+          "ad_type": "collapsible",
+          "is_load_n_show": true,
+          "is_await_show": false,
+          "is_force_show": false,
+          "ad_close": true
+        },
+        {
+          "id": "ads_space_end_game",
+          "ad_unit_id": "ca-app-pub-2290293694594597/7209238039",
+          "ad_delta_time": 30,
+          "ad_await_time": 0,
+          "ad_show_at": 0,
+          "ad_max_number": 0,
+          "is_reload": false,
+          "ad_type": "collapsible",
+          "is_load_n_show": true,
+          "is_await_show": false,
+          "is_force_show": false,
+          "ad_close": true
+        },
+        {
+          "id": "ads_space_intro",
+          "ad_unit_id": "ca-app-pub-2290293694594597/3792555050",
+          "ad_delta_time": 0,
+          "ad_await_time": 0,
+          "ad_show_at": 0,
+          "is_reload": false,
+          "ad_max_number": 0,
+          "ad_type": "button_bottom",
+          "is_load_n_show": false,
+          "is_await_show": true,
+          "is_force_show": false,
+          "ad_close": true
+        },
+        {
+          "id": "ads_space_language",
+          "ad_unit_id": "ca-app-pub-2290293694594597/3780962671",
+          "ad_delta_time": 0,
+          "ad_await_time": 0,
+          "ad_show_at": 0,
+          "is_reload": false,
+          "ad_type": "custom_2",
+          "is_load_n_show": false,
+          "is_await_show": true,
+          "is_force_show": false,
+          "ad_close": true
+        },
+        {
+          "id": "ads_space_language_2",
+          "ad_unit_id": "ca-app-pub-2290293694594597/2671045076",
+          "ad_delta_time": 0,
+          "ad_await_time": 0,
+          "ad_show_at": 0,
+          "is_reload": false,
+          "ad_type": "button_top",
+          "is_load_n_show": false,
+          "is_await_show": true,
+          "is_force_show": false,
+          "ad_close": true
+        },
+        {
+          "id": "ads_nt_full_intro",
+          "ad_unit_id": "",
+          "ad_delta_time": 0,
+          "ad_await_time": 0,
+          "ad_show_at": 0,
+          "is_reload": false,
+          "ad_type": "fullscreen",
+          "is_load_n_show": false,
+          "is_await_show": false,
+          "is_force_show": false,
+          "ad_close": true
+        },
+        {
+          "id": "ads_inter_all_native",
+          "ad_unit_id": "ca-app-pub-2290293694594597/7528635997",
+          "ad_delta_time": 60,
+          "ad_await_time": 0,
+          "ad_show_at": 0,
+          "is_reload": true,
+          "ad_type": "full",
+          "is_load_n_show": true,
+          "is_await_show": false,
+          "is_force_show": false,
+          "ad_close": true
+        },
+        {
+          "id": "ads_reward_native",
+          "ad_unit_id": "ca-app-pub-2290293694594597/2638238521",
+          "ad_delta_time": 0,
+          "ad_await_time": 0,
+          "ad_show_at": 0,
+          "is_reload": true,
+          "ad_type": "full",
+          "is_load_n_show": false,
+          "is_await_show": false,
+          "is_force_show": false,
+          "ad_close": false
+        },
+        {
+          "id": "ads_nt_full_trending",
+          "ad_unit_id": "ca-app-pub-2290293694594597/6413832004",
+          "ad_delta_time": 0,
+          "ad_await_time": 0,
+          "ad_show_at": 0,
+          "is_reload": false,
+          "ad_type": "fullscreen",
+          "is_load_n_show": true,
+          "is_await_show": false,
+          "is_force_show": false,
+          "ad_close": true
+        }
+      ],
+      "banner": [
+        {
+          "id": "ads_bn_home",
+          "ad_unit_id": "ca-app-pub-2290293694594597/5955683968",
+          "ad_delta_time": 30,
+          "ad_await_time": 0,
+          "ad_show_at": 0,
+          "is_reload": false,
+          "ad_type": "adaptive",
+          "is_load_n_show": true,
+          "is_await_show": false,
+          "is_force_show": false,
+          "ad_close": true
+        },
+        {
+          "id": "ads_space_splash",
+          "ad_unit_id": "ca-app-pub-2290293694594597/9224861040",
+          "ad_delta_time": 0,
+          "ad_await_time": 0,
+          "ad_show_at": 0,
+          "is_reload": false,
+          "ad_type": "medium",
+          "is_load_n_show": true,
+          "is_await_show": false,
+          "is_force_show": false,
+          "ad_close": true
+        }
+      ],
+      "interstitial": [
+        {
+          "id": "ads_inter_after_rw",
+          "ad_unit_id": "ca-app-pub-2290293694594597/6472647841",
+          "ad_delta_time": 0,
+          "ad_await_time": 0,
+          "ad_show_at": 0,
+          "is_reload": true,
+          "ad_type": "normal",
+          "is_load_n_show": false,
+          "is_await_show": false,
+          "is_force_show": true,
+          "ad_close": false
+        },
+        {
+          "id": "ads_inter_all",
+          "ad_unit_id": "",
+          "ad_delta_time": 45,
+          "ad_await_time": 8,
+          "ad_show_at": 0,
+          "is_reload": true,
+          "ad_type": "full",
+          "is_load_n_show": false,
+          "is_await_show": false,
+          "is_force_show": true,
+          "ad_close": false
+        },
+        {
+          "id": "ads_splash",
+          "ad_unit_id": "",
+          "ad_delta_time": 0,
+          "ad_await_time": 0,
+          "ad_show_at": 0,
+          "is_reload": false,
+          "ad_type": "full",
+          "is_load_n_show": false,
+          "is_await_show": false,
+          "is_force_show": false,
+          "ad_close": false
+        },
+        {
+          "id": "ads_full_intro",
+          "ad_unit_id": "",
+          "ad_delta_time": 0,
+          "ad_await_time": 5,
+          "ad_show_at": 0,
+          "is_reload": false,
+          "ad_type": "full",
+          "is_load_n_show": false,
+          "is_await_show": true,
+          "is_force_show": false,
+          "ad_close": false
+        }
+      ],
+      "reward": [
+        {
+          "id": "ads_reward",
+          "ad_unit_id": "ca-app-pub-2290293694594597/3425707631",
+          "ad_delta_time": 0,
+          "ad_await_time": 0,
+          "ad_show_at": 0,
+          "is_reload": true,
+          "ad_type": "double",
+          "is_load_n_show": false,
+          "is_await_show": false,
+          "is_force_show": true,
+          "ad_close": false
+        }
+      ]
+    }
+  ]
+}
